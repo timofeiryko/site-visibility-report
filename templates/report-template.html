@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     site-visibility-report — 12-section skeleton.
+     Copy to ВИТРИНЫ/<domain>/<domain>-report.html, replace every
+     {{...}} and <!-- example --> block with measured content, then:
+       python scripts/render_pdf.py  (for the PDF)
+       python scripts/make_standalone.py  (inlines this CSS + images)
+     Components & colours: see report.css + templates/STRUCTURE.md.
+     ============================================================ -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{DOMAIN}} — Аудит SEO / GEO / AEO</title>
+<link rel="stylesheet" href="../site-visibility-report/templates/report.css">
+</head>
+<body>
+
+<!-- 0 · COVER -->
+<header class="cover"><div class="wrap">
+  <div class="kicker">Витрина-отчёт · Аудит видимости сайта</div>
+  <h1>{{DOMAIN}}</h1>
+  <div class="sub">Аудит <b>SEO</b> (поиск) · <b>GEO</b> (нейросети) · <b>AEO</b> (ответы/голос) — с живым замером AI-видимости и анализом конкурентов.</div>
+  <div class="meta"><span>Объект: <b>{{SUBJECT}}</b></span><span>Дата: <b>{{DATE}}</b></span><span>Тип: <b>{{AUDIT_TYPE}}</b></span></div>
+  <div class="coverGrid">
+    <div>
+      <div class="scoreRow">
+        <!-- class = good(≥8) / warn(5–7) / bad(≤4) -->
+        <div class="sCard warn"><div class="lbl">SEO</div><div class="num">{{SEO}}<small style="font-size:18px">/10</small></div><div class="st">{{SEO_STATUS}}</div></div>
+        <div class="sCard bad"><div class="lbl">GEO</div><div class="num">{{GEO}}<small style="font-size:18px">/10</small></div><div class="st">{{GEO_STATUS}}</div></div>
+        <div class="sCard warn"><div class="lbl">AEO</div><div class="num">{{AEO}}<small style="font-size:18px">/10</small></div><div class="st">{{AEO_STATUS}}</div></div>
+        <div class="sCard neutral"><div class="lbl">Итого</div><div class="num">{{COMBINED}}</div><div class="st" style="color:#9DB4E0">Средний</div></div>
+      </div>
+      <div class="verdict"><span class="tag">ГЛАВНЫЙ ВЫВОД</span><p>{{VERDICT}}</p></div>
+    </div>
+    <div><div class="shot"><img src="{{SCREENSHOT}}" alt="Главная {{DOMAIN}}"></div></div>
+  </div>
+</div></header>
+
+<nav class="toc"><div class="wrap"><b>Разделы</b>
+  <a href="#s1">1 · Резюме</a><a href="#s2">2 · Оценки</a><a href="#s3">3 · Профиль</a>
+  <a href="#s4">4 · SEO</a><a href="#s5">5 · GEO</a><a href="#s6">6 · AEO</a>
+  <a href="#s7">7 · AI-видимость</a><a href="#s8">8 · Конкуренты</a><a href="#s9">9 · План</a>
+  <a href="#s10">10 · Работает</a><a href="#s11">11 · Методология</a>
+</div></nav>
+
+<!-- 1 · EXECUTIVE SUMMARY -->
+<section id="s1"><div class="wrap"><div class="secHead"><span class="no">01</span><h2>Краткое резюме</h2></div>
+  <p class="lead">{{LEAD}}</p>
+  <div class="grid2">
+    <div class="card"><h3>Что работает</h3><ul class="clean"><li><!-- сильная сторона --></li></ul></div>
+    <div class="card" style="border-color:#FCA5A5"><h3 style="color:var(--red)">Что ломает видимость</h3><ul class="clean"><li><!-- риск --></li></ul></div>
+  </div>
+  <!-- scorecard tbl (SEO/GEO/AEO/Итого + Ключевой вывод), then a top "callout critical" if there is a gating issue -->
+</div></section>
+
+<!-- 2 · SCORECARD -->
+<section id="s2"><div class="wrap"><div class="secHead"><span class="no">02</span><h2>Панель оценок</h2></div>
+  <div class="gauges">
+    <!-- one per sub-score; --v = score, --c = var(--green|--amber|--red) -->
+    <div class="gauge"><div class="ring" style="--v:84;--c:var(--green)"><div class="v">84</div></div><div class="gl">Технический SEO</div><div class="gg">B+</div></div>
+    <!-- … repeat for each subscore … -->
+  </div>
+  <h3 style="margin-top:30px">Главный разрыв GEO: инфраструктура vs авторитет</h3>
+  <div class="split">
+    <div class="meter"><div class="top"><div><b>GEO-инфраструктура</b><br><small>на сайте</small></div><div class="big" style="color:var(--green)">80</div></div><div class="track"><div class="fill" style="width:80%;background:var(--green)"></div></div></div>
+    <div class="meter"><div class="top"><div><b>GEO-авторитет</b><br><small>вне сайта</small></div><div class="big" style="color:var(--red)">8</div></div><div class="track"><div class="fill" style="width:8%;background:var(--red)"></div></div></div>
+  </div>
+</div></section>
+
+<!-- 3 · PROFILE -->
+<section id="s3"><div class="wrap"><div class="secHead"><span class="no">03</span><h2>Профиль сайта и карта обхода</h2></div>
+  <div class="kpi"><div class="k"><div class="n">688</div><div class="l">URL в sitemap</div></div><!-- … --></div>
+  <!-- pages tbl: Страница | Тип | Слов | Разметка | Замечание (pill good/warn/bad) -->
+</div></section>
+
+<!-- 4 · SEO --><section id="s4"><div class="wrap"><div class="secHead"><span class="no">04</span><h2>SEO — находимость в поиске</h2></div>
+  <div class="grid2"><div class="card"><h3>Технический SEO</h3><ul class="clean"></ul></div><div class="card"><h3>On-Page SEO</h3><ul class="clean"></ul></div></div>
+  <!-- callout(s): critical/high/medium — incl. indexation/stale-index if relevant --></div></section>
+
+<!-- 5 · GEO --><section id="s5"><div class="wrap"><div class="secHead"><span class="no">05</span><h2>GEO — оптимизация под генеративные движки</h2></div>
+  <div class="grid3"><div class="card"></div><div class="card"></div><div class="card"></div></div>
+  <!-- E-E-A-T card + Brand Authority card; per-platform tbl (AIO/ChatGPT/Perplexity/Gemini/Copilot) --></div></section>
+
+<!-- 6 · AEO --><section id="s6"><div class="wrap"><div class="secHead"><span class="no">06</span><h2>AEO — ответы и голос</h2></div>
+  <div class="grid2"><div class="card"></div><div class="card"></div></div></div></section>
+
+<!-- 7 · AI VISIBILITY --><section id="s7"><div class="wrap"><div class="secHead"><span class="no">07</span><h2>🔬 Бенчмарк AI-видимости (живой замер)</h2></div>
+  <div class="kpi"><div class="k"><div class="n" style="color:var(--red)">0%</div><div class="l">упоминаний</div></div><!-- … --></div>
+  <!-- per-query tbl; share-of-voice bars (.bar / .bar.me for the subject) --></div></section>
+
+<!-- 8 · COMPETITORS --><section id="s8"><div class="wrap"><div class="secHead"><span class="no">08</span><h2>Конкурентное окружение</h2></div>
+  <!-- matrix tbl: Бренд | Сегмент | llms.txt | Разметка | URL | Wikipedia | Trustpilot | AI-видимость; subject row highlighted -->
+  <div class="grid2"><div class="card" style="border-color:#bbf7d0"><h3 style="color:var(--green)">Где впереди</h3></div><div class="card" style="border-color:#FCA5A5"><h3 style="color:var(--red)">Где отстаёт</h3></div></div></div></section>
+
+<!-- 9 · ACTION PLAN --><section id="s9"><div class="wrap"><div class="secHead"><span class="no">09</span><h2>Приоритетный план действий</h2></div>
+  <!-- tbl: Приоритет(pill) | Действие | Измерение | Усилие | Эффект; then grid4 30-day roadmap --></div></section>
+
+<!-- 10 · WHAT WORKS --><section id="s10"><div class="wrap"><div class="secHead"><span class="no">10</span><h2>Что уже работает хорошо</h2></div>
+  <div class="grid2"><div class="callout win"><div class="h">✅ …</div><div></div></div></div></div></section>
+
+<!-- 11 · APPENDIX --><section id="s11"><div class="wrap"><div class="secHead"><span class="no">11</span><h2>Приложение: методология, оценки, глоссарий</h2></div>
+  <div class="grid2"><div class="card"><h3>Как собраны данные</h3></div><div class="card"><h3>Оговорки честности</h3></div></div>
+  <div class="card"><h3>Глоссарий</h3></div></div></section>
+
+<div class="foot"><div class="wrap">Витрина-отчёт · SEO / GEO / AEO · <b>{{DOMAIN}}</b> · {{DATE}}</div></div>
+</body></html>

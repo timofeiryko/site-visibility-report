@@ -1,0 +1,77 @@
+{
+  "_comment": "Worked data sheet (mobilexy.com, 2026-06-13). Documents the fields used to assemble a report. Numbers are measured 0-100 sub-scores; dimensions are 1-10.",
+  "meta": {
+    "domain": "mobilexy.com",
+    "subject": "MobileXY — travel eSIM + виртуальные номера",
+    "operator": "Kingsley Avenue Ltd (UK)",
+    "language": "ru",
+    "date": "2026-06-13",
+    "audit_type": "Полный аудит",
+    "screenshot": "assets/mobilexy-home.png"
+  },
+  "dimensions": {
+    "seo":  {"score10": 7, "status": "На уровне", "class": "warn"},
+    "geo":  {"score10": 4, "status": "Требует работы", "class": "bad"},
+    "aeo":  {"score10": 7, "status": "На уровне", "class": "warn"},
+    "combined": "18/30"
+  },
+  "verdict": "GEO-готов, но GEO-невидим: сильная инфраструктура (SSR, разметка, лучший llms.txt, открытые краулеры) при нулевом заработанном авторитете и устаревшем индексе бренда.",
+  "subscores": [
+    {"label": "Технический SEO", "score": 84, "grade": "B+", "color": "green"},
+    {"label": "On-Page SEO", "score": 71, "grade": "C+", "color": "amber"},
+    {"label": "Разметка Schema", "score": 72, "grade": "B-", "color": "amber"},
+    {"label": "AEO (ответы)", "score": 74, "grade": "B", "color": "amber"},
+    {"label": "llms.txt", "score": 78, "grade": "Хорошо", "color": "green"},
+    {"label": "Доступ AI-краулеров", "score": 100, "grade": "A", "color": "green"},
+    {"label": "Контент / E-E-A-T", "score": 48, "grade": "C", "color": "amber"},
+    {"label": "Цитируемость", "score": 35, "grade": "D", "color": "red"},
+    {"label": "Готовность AI-платформ", "score": 47, "grade": "C-", "color": "amber"},
+    {"label": "Авторитет бренда", "score": 6, "grade": "F", "color": "red"}
+  ],
+  "geo_split": {"infrastructure": 80, "authority": 8},
+  "cwv": {"available": false, "note": "Безключевой PSI вернул 429; рекомендован бесплатный PSI-ключ."},
+  "profile_kpis": [
+    {"n": "688", "l": "URL в sitemap.xml"},
+    {"n": "10", "l": "страниц проанализировано"},
+    {"n": "~240", "l": "страниц стран"},
+    {"n": "~33", "l": "гайда /guides"},
+    {"n": "8", "l": "языков (hreflang)"},
+    {"n": "SSR", "l": "Laravel · LiteSpeed"}
+  ],
+  "ai_visibility": {
+    "mention_rate": "0% (0/7)",
+    "citation_rate": "0% (0/7)",
+    "verdict": "Нулевая AI-видимость; брендовый запрос уводит на eSIMX / MobileX.",
+    "queries": [
+      {"query": "best eSIM for international travel 2026", "mentioned": false, "cited": false, "dominators": "Holafly, Jetpac, Saily, Airalo, Ubigi"},
+      {"query": "cheapest eSIM with crypto/USDT", "mentioned": false, "cited": false, "dominators": "Cryptorefills, MobiMatter, BitJoy"},
+      {"query": "virtual number to receive SMS (WhatsApp)", "mentioned": false, "cited": false, "dominators": "Grizzly SMS, Quackr, eSIM Plus"},
+      {"query": "eSIM that also gives a phone number", "mentioned": false, "cited": false, "dominators": "Airalo, eSIM Plus, Holafly, aloSIM"},
+      {"query": "best eSIM for Australia backpackers 2026", "mentioned": false, "cited": false, "dominators": "Saily, Sim Local, Holafly, Ubigi"},
+      {"query": "is mobilexy legit / mobilexy review", "mentioned": false, "cited": false, "dominators": "AI подменяет на eSIMX, MobileX"},
+      {"query": "Holafly vs Airalo cheaper alternatives", "mentioned": false, "cited": false, "dominators": "Saily, Jetpac, aloSIM"}
+    ],
+    "share_of_voice": [
+      {"brand": "Holafly", "count": 4}, {"brand": "Airalo", "count": 4},
+      {"brand": "Saily", "count": 3}, {"brand": "Jetpac", "count": 3},
+      {"brand": "Ubigi/aloSIM/eSIM Plus/Nomad", "count": 2}, {"brand": "MobileXY", "count": 0, "me": true}
+    ]
+  },
+  "competitors": [
+    {"name": "MobileXY", "me": true, "segment": "eSIM + номера, крипта", "llmstxt": "да ★ лучший", "schema": "Org, WebSite, FAQPage", "urls": 688, "wikipedia": false, "trustpilot": "нет", "aiviz": "~0"},
+    {"name": "eSIM Plus", "segment": "eSIM + номера", "llmstxt": "да (каталог)", "schema": "Org, FAQ, SoftwareApp", "urls": 3875, "wikipedia": false, "trustpilot": "4.5", "aiviz": "низкая"},
+    {"name": "Numero eSIM", "segment": "eSIM + номера", "llmstxt": "нет*", "schema": "Org, ItemList, CollectionPage", "urls": 2736, "wikipedia": false, "trustpilot": "3.5", "aiviz": "низкая"},
+    {"name": "Airalo", "segment": "eSIM (лидер)", "llmstxt": "нет", "schema": "защищён", "urls": 422, "wikipedia": true, "trustpilot": "3.9/30k", "aiviz": "очень высокая"},
+    {"name": "Holafly", "segment": "eSIM (премиум)", "llmstxt": "нет", "schema": "Org, FAQ, AggregateRating, MobileApp", "urls": "4276/локаль", "wikipedia": true, "trustpilot": "4.6/78k", "aiviz": "очень высокая"},
+    {"name": "Saily", "segment": "eSIM (NordVPN)", "llmstxt": "нет", "schema": "защищён", "urls": "705/локаль", "wikipedia": "через Nord", "trustpilot": "4.7/25k", "aiviz": "высокая"}
+  ],
+  "action_plan": [
+    {"priority": "Critical", "action": "Переиндексация + чистка легаси (Search Console, старые WordPress-URL, 301, старая FB-страница)", "dim": "SEO/Бренд", "effort": "Средн.", "impact": "Очень высокий"},
+    {"priority": "Critical", "action": "Заработать авторитет: Trustpilot, листиклы, Wikidata, Reddit/YouTube", "dim": "GEO/Бренд", "effort": "Высок.", "impact": "Очень высокий"},
+    {"priority": "High", "action": "Дизамбигуация имени + Organization sameAs", "dim": "GEO", "effort": "Низк.", "impact": "Высокий"},
+    {"priority": "High", "action": "Разметка /virtual-numbers: Product+Offer+FAQPage", "dim": "SEO/AEO", "effort": "Низк.", "impact": "Высокий"},
+    {"priority": "High", "action": "E-E-A-T: авторы-люди, указать юрлицо", "dim": "GEO", "effort": "Средн.", "impact": "Высокий"},
+    {"priority": "Medium", "action": "Уникальные meta на 6 страницах; убрать брендовый префикс title", "dim": "SEO", "effort": "Низк.", "impact": "Средний"},
+    {"priority": "Quick win", "action": "x-default/canonical; alt /about; llms-full.txt; ниши крипто-eSIM и eSIM+номер", "dim": "SEO/GEO", "effort": "Низк.", "impact": "Средний"}
+  ]
+}

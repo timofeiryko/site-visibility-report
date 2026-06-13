@@ -1,0 +1,19 @@
+site-visibility-report
+Copyright (c) 2026 Timofei Ryko — MIT License (see LICENSE).
+
+------------------------------------------------------------------------
+Bundled third-party code (scripts/vendor/), used under the MIT License:
+
+  fetch_page.py, citability_scorer.py, brand_scanner.py
+  from "geo-seo-claude" — Copyright (c) 2026 Zubair Trabzada
+  https://github.com/zubair-trabzada/geo-seo-claude
+  Full license text: scripts/vendor/LICENSE-geo-seo-claude.txt
+
+------------------------------------------------------------------------
+Methodology, scoring and the PDF report format also draw on these open skills:
+
+  SEO-GEO-AEO-Skill  — Alex Labat        (1–10 SEO/GEO/AEO scoring + PDF layout)
+  claude-seo         — AgriciDaniel      (SEO rubrics)
+  marketingskills    — Corey Haines      (CRO / competitor framing)
+
+These are credited as inspiration; their code is NOT redistributed here.

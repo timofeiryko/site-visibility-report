@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Per-site build artifacts — never ship a client report in the skill repo
+**/data/
+**/_pdf-source.html
+**/assets/_qa*.png
+
+# Rendered example reports are excluded from the public repo by default.
+# (They are real audits of named sites; add deliberately if you want them public.)
+examples/*.html
+examples/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
